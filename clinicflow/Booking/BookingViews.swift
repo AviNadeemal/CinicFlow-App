@@ -6,9 +6,15 @@
 //
 
 import SwiftUI
+<<<<<<< HEAD
 import Combine // Required for @Published and ObservableObject functionality
 
 // MARK: - Booking State Model
+=======
+import Combine 
+
+// Booking State Model
+>>>>>>> 7a6bda1380034fd0d7c281f3981b8179447380e4
 class BookingState: ObservableObject {
     @Published var selectedDepartment: Department?
     @Published var selectedDoctor: Doctor?
@@ -36,7 +42,11 @@ struct Doctor: Identifiable, Hashable {
     let reviewCount: Int
 }
 
+<<<<<<< HEAD
 // MARK: - Booking Step 1: Select Department
+=======
+//  Booking Step 1: Select Department
+>>>>>>> 7a6bda1380034fd0d7c281f3981b8179447380e4
 struct BookingStep1View: View {
     @StateObject var bookingState = BookingState()
     @State private var searchText = ""
@@ -131,7 +141,11 @@ struct BookingStep1View: View {
     }
 }
 
+<<<<<<< HEAD
 // MARK: - Booking Step 2: Select Doctor
+=======
+//  Booking Step 2: Select Doctor
+>>>>>>> 7a6bda1380034fd0d7c281f3981b8179447380e4
 struct BookingStep2View: View {
     @ObservedObject var bookingState: BookingState
     @State private var navigateNext = false
@@ -230,7 +244,11 @@ struct BookingStep2View: View {
     }
 }
 
+<<<<<<< HEAD
 // MARK: - Booking Step 3: Date & Time
+=======
+// Booking Step 3: Date & Time
+>>>>>>> 7a6bda1380034fd0d7c281f3981b8179447380e4
 struct BookingStep3View: View {
     @ObservedObject var bookingState: BookingState
     @State private var navigateNext = false
@@ -354,7 +372,11 @@ struct BookingStep3View: View {
     }
 }
 
+<<<<<<< HEAD
 // MARK: - Booking Step 4: Confirm
+=======
+//  Booking Step 4: Confirm
+>>>>>>> 7a6bda1380034fd0d7c281f3981b8179447380e4
 struct BookingStep4View: View {
     @ObservedObject var bookingState: BookingState
     @State private var navigateToSuccess = false
@@ -465,7 +487,11 @@ struct BookingSummaryRow: View {
     }
 }
 
+<<<<<<< HEAD
 // MARK: - Appointment Confirmed
+=======
+//  Appointment Confirmed
+>>>>>>> 7a6bda1380034fd0d7c281f3981b8179447380e4
 struct AppointmentConfirmedView: View {
     @Environment(\.dismiss) var dismiss
 
