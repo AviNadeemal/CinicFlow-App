@@ -1,7 +1,6 @@
-// SplashAndSignInViews.swift
 import SwiftUI
 
-// MARK: - Splash / Onboarding View
+// Onboarding View
 struct SplashView: View {
     @EnvironmentObject var appState: AppState
     @State private var navigateToSignIn = false
@@ -13,7 +12,6 @@ struct SplashView: View {
                 LinearGradient.cfPrimary
                     .ignoresSafeArea()
 
-                // Background decoration
                 Circle().fill(Color.white.opacity(0.06)).frame(width: 300, height: 300).offset(x: 120, y: -200)
                 Circle().fill(Color.white.opacity(0.04)).frame(width: 200, height: 200).offset(x: -120, y: 250)
 
@@ -58,7 +56,7 @@ struct SplashView: View {
                         }
 
                         Button {
-                            // Takes user to the Sign In Form
+                            
                             navigateToSignIn = true
                         } label: {
                             Text("Sign In")
@@ -91,7 +89,7 @@ struct SplashView: View {
     }
 }
 
-// MARK: - Sign In View
+// Sign In View
 struct SignInView: View {
     @EnvironmentObject var appState: AppState
     @State private var email = "ans@email.com"
@@ -121,9 +119,9 @@ struct SignInView: View {
                 }
                 .padding(.horizontal, 16).padding(.top, 8).padding(.bottom, 16)
 
-                // The Button that triggers the transition to Home
+                
                 CFPrimaryButton(title: "Sign In") {
-                    // Update global state to trigger clinicflowApp's view switch
+                    
                     appState.isLoggedIn = true
                 }
 
