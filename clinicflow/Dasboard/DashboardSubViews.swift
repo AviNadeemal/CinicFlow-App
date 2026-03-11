@@ -1,15 +1,8 @@
-//
-//  DashboardSubViews.swift
-//  clinicflow
-//
-//  Created on 2026-03-04.
-//
 
 import SwiftUI
 import MapKit
 import Combine
 
-// MARK: - Clinic Map View
 struct ClinicMapView: View {
     @State private var selectedFloor = 0
     @State private var selectedRoom: (name: String, rect: CGRect)? = nil
@@ -78,7 +71,7 @@ struct ClinicMapView: View {
                     
                     if selectedRoom != nil {
                         Button {
-                            // Start action
+                            
                         } label: {
                             Text("Start Navigation")
                                 .font(.system(size: 15, weight: .bold))
@@ -113,7 +106,7 @@ struct ClinicMapView: View {
     }
 }
 
-// MARK: - Realistic Clinic Floor Plan
+// Realistic Clinic Floor Plan
 struct ClinicFloorPlanView: View {
     let floor: Int
     @Binding var selectedRoom: (name: String, rect: CGRect)?
@@ -200,7 +193,7 @@ struct ClinicFloorPlanView: View {
     }
 }
 
-// MARK: - Queue Status View
+// Queue Status View
 struct QueueStatusView: View {
     @State private var notifyWhenClose = true
     var body: some View {
@@ -230,7 +223,7 @@ struct QueueStatusView: View {
     }
 }
 
-// MARK: - Appointment Details View
+// Appointment Details View
 struct AppointmentDetailsView: View {
     @State private var selectedSegment = 0
     @State private var navigateToBooking = false
@@ -294,7 +287,7 @@ struct AppointmentDetailsView: View {
     }
 }
 
-// MARK: - Missing Helper Components
+// Missing Helper Components
 
 struct PrimaryAppointmentCard: View {
     var body: some View {
@@ -434,7 +427,6 @@ struct MapPin: View {
     }
 }
 
-// MARK: - Rounded corner extension
 extension View {
     func cornerRadius(_ radius: CGFloat, corners: UIRectCorner) -> some View {
         clipShape(RoundedCorner(radius: radius, corners: corners))
